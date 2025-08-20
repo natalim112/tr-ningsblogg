@@ -1,0 +1,140 @@
+/* ===== Bas ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+:root {
+  --text: #222;
+  --card-bg: #ffffffdd;
+  --accent: #ff6f61;
+  --accent-dark: #e45749;
+  --danger: #d9534f;
+}
+
+body.dark {
+  --text: #f4f4f4;
+  --card-bg: #2c2c2cdd;
+  --accent: #66b3ff;
+  --accent-dark: #5599dd;
+  --danger: #ff6666;
+  background: linear-gradient(135deg, #232526, #414345);
+}
+
+#app {
+  max-width: 800px;
+  width: 90%;
+  margin: 2rem auto;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--accent);
+  color: white;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+header button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #ccc;
+}
+section:last-child {
+  border-bottom: none;
+}
+h2, h3 {
+  margin: 0.5rem 0;
+  color: var(--accent-dark);
+}
+
+/* ===== Inputs ===== */
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn:hover {
+  background: var(--accent-dark);
+}
+.btn.primary {
+  width: 100%;
+  margin-top: 1rem;
+}
+.btn.danger {
+  background: var(--danger);
+}
+.btn.danger:hover {
+  background: #c9302c;
+}
+
+/* ===== Entries ===== */
+#entriesList {
+  list-style: none;
+  padding: 0;
+}
+.entry {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 0.8rem;
+  margin-bottom: 0.6rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+body.dark .entry {
+  background: #444;
+  border-color: #666;
+}
+
+/* ===== Footer ===== */
+footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+  background: var(--card-bg);
+}
+

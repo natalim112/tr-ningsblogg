@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kost & Träning Dagbok</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Min Kost- & Träningsdagbok</h1>
+    <button id="toggleTheme">🌙 / ☀️</button>
+  </header>
+
+  <main>
+    <section id="entryForm">
+      <h2>Ny Dagbokspost</h2>
+      <form id="logForm">
+        <label>Datum:
+          <input type="date" id="date" required />
+        </label>
+        <label>Vikt (kg):
+          <input type="number" id="weight" step="0.1"/>
+        </label>
+        <label>Humör:
+          <input type="text" id="mood"/>
+        </label>
+        <label>Anteckningar:
+          <textarea id="notes"></textarea>
+        </label>
+
+        <h3>Måltider</h3>
+        <div id="meals"></div>
+        <button type="button" id="addMeal">+ Lägg till måltid</button>
+
+        <h3>Träning</h3>
+        <div id="workouts"></div>
+        <button type="button" id="addWorkout">+ Lägg till träning</button>
+
+        <button type="submit">Spara</button>
+      </form>
+    </section>
+
+    <section id="entriesSection">
+      <h2>Loggar</h2>
+      <div id="filters">
+        <label>Från: <input type="date" id="filterFrom"></label>
+        <label>Till: <input type="date" id="filterTo"></label>
+        <label>Sök: <input type="text" id="filterText"></label>
+      </div>
+      <ul id="entriesList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <button id="exportData">Exportera</button>
+    <button id="importData">Importera</button>
+    <input type="file" id="importFile" style="display:none"/>
+    <button id="clearAll">Rensa allt</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
